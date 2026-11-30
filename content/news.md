@@ -93,3 +93,31 @@ Title = the article's exact original headline. Date = the date shown on the page
 - date: 2026-11-23
 - category: market
 - takeaway: Angolan state miner Endiama's CEO said Angola will pay about $180 million for a 10% stake in De Beers as Anglo American sells the company, joining Botswana, already a 15% shareholder, and Namibia among the expected new owners.
+
+## DMIA Opens Diamond Verification Center in NYC
+- link: https://nationaljeweler.com/articles/15532-dmia-opens-diamond-verification-center-in-nyc
+- source: National Jeweler
+- date: 2026-11-24
+- category: ai
+- takeaway: The Diamond Manufacturers & Importers Association of America opened a center at 580 Fifth Avenue in New York where traders can screen parcels for synthetic diamonds using instruments from De Beers, GIA and JTR Technology, free to the trade through December 31.
+
+## Jewelry Continues to Shine in Bain’s Annual Luxury Report
+- link: https://nationaljeweler.com/articles/15528-jewelry-continues-to-shine-in-bain-s-annual-luxury-report
+- source: National Jeweler
+- date: 2026-11-24
+- category: market
+- takeaway: Bain & Company expects global luxury spending of about €1.5 trillion ($1.7 trillion) in 2026, up as much as 2%, with jewelry the strongest category at 8–10% sales growth versus 3–5% for watches.
+
+## US Jewelry Spending Rises During Black Friday Sales – Mastercard
+- link: https://rapaport.com/news/us-jewelry-spending-rises-during-black-friday-sales-mastercard/
+- source: Rapaport
+- date: 2026-11-29
+- category: market
+- takeaway: Mastercard SpendingPulse data show U.S. jewelry sales rose 4.6% year over year on Black Friday (November 27), with online jewelry spending up 13% and in-store up 3.8%, against a 6% rise in overall retail spending.
+
+## Kimberley Process plenary opens in Delhi as India chairs 2026
+- link: https://www.nationpress.com/national/india-hosts-kimberley-process-plenary-in-delhi
+- source: NationPress
+- date: 2026-11-30
+- category: market
+- takeaway: India's Commerce Secretary opened the five-day Kimberley Process plenary in New Delhi on November 30, setting out priorities that include voluntary, phased digital KP certificates; official figures cited put India's 2025 rough imports at about 106 million carats (around $11 billion).
