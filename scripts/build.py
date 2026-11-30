@@ -1,7 +1,7 @@
 """Build data/site.json from the editable files. (The price history is not published as a separate file.)
 
 Inputs
-  content/profile.md, content/projects/*.md, content/ai-resources.md, content/news.md
+  content/profile.md, content/projects/*.md, content/ai-resources.md, content/ai-startups.md, content/news.md
   prices/YYYY-MM-DD_*.csv          retailer price exports (title column + price column)
   prices/YYYY-MM-DD_comment.txt    optional comment for that edition
 
@@ -239,18 +239,29 @@ def main():
              "date": n.get("date", ""), "category": n.get("category", "market").lower(),
              "takeaway": n.get("takeaway", "")}
             for n in parse_md(os.path.join(cdir, "news.md")) if n.get("link")]
+    spath = os.path.join(cdir, "ai-startups.md")
+    startups = []
+    for c in (parse_md(spath) if os.path.exists(spath) else []):
+        if not c.get("link"):
+            continue
+        about = c.get("about", "")
+        if len(about.split()) > 75:
+            warnings.append(f"content/ai-startups.md: '{c['title']}' paragraph is over 75 words")
+        if not re.fullmatch(r"\d{4}", c.get("founded", "")):
+            warnings.append(f"content/ai-startups.md: '{c['title']}' needs a four-digit founded year")
+        startups.append({"name": c["title"], "url": c["link"], "founded": c.get("founded", ""), "about": about})
     editions = build_prices()
 
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     site = {"profile": profile, "projects": projects, "resources": resources, "news": news, "editions": editions,
-            "leaderboard": build_leaderboard()}
+            "leaderboard": build_leaderboard(), "startups": startups}
     with open(os.path.join(ROOT, "data", "site.json"), "w", encoding="utf-8") as f:
         json.dump(site, f, ensure_ascii=False, indent=1)
     stamp_assets()
     for wmsg in warnings:
         print("WARNING:", wmsg)
     print(f"Built site.json: {len(editions)} price edition(s), {len(projects)} project(s), "
-          f"{len(resources)} AI resource(s), {len(news)} news item(s).")
+          f"{len(resources)} AI resource(s), {len(startups)} AI startup(s), {len(news)} news item(s).")
 
 
 def stamp_assets():

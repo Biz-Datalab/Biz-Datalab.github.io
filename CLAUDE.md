@@ -51,7 +51,12 @@ guide and the repo disagree, trust the repo and update this guide.
   beside the AI Watch intro (`renderLLM()`). date = the page's "Usage data through" date; exactly 10 rows
   `rank | model | author | weekly tokens | change`. Rebuilt as text, never a screenshot (logos). Updated by the weekly
   scheduled task "Weekly LLM leaderboard" (Mondays 2:37 pm Pacific).
-- `index.html`: `renderNews()` and `renderRes()`. `project.html`: project page renderer. `assets/site.css`: styles.
+- `content/ai-startups.md`: "AI startups to watch" cards below the AI Watch list (`renderStartups()`). Fields: link,
+  founded (four-digit year), about (one paragraph, 75 words or fewer, with year founded and product or service; build.py
+  warns if longer). Newest founding year first. The owner sends company websites to add over time. Confirm the founding
+  year from the company's own site first, otherwise from at least two independent sources; leave out details that
+  cannot be confirmed. No valuations or funding hype.
+- `index.html`: `renderNews()`, `renderRes()` and `renderStartups()`. `project.html`: project page renderer. `assets/site.css`: styles.
 - `HOW-TO-UPDATE.md`: the owner's own step-by-step guide. Keep it in sync when workflows change.
 
 ## House rules (always)

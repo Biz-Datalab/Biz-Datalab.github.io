@@ -110,6 +110,15 @@ OpenRouter's weekly leaderboard. To fix it by hand, edit **content/llm-leaderboa
 
 ---
 
+## 8. AI startups to watch (AI Watch)
+
+The cards below the AI Watch list come from **content/ai-startups.md**. The easiest way to add one is to ask Claude
+with the company's website. To add one by hand, copy the example block in that file and fill in **link**,
+**founded** (four-digit year), and **about** (one paragraph, 75 words or fewer: year founded, where, who, and the
+product or service). Companies with the newest founding year show first.
+
+---
+
 ## If something goes wrong
 
 - **Red cross in the Actions tab:** click it, then click "build" to see the message.

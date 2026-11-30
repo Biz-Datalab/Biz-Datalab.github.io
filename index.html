@@ -7,7 +7,7 @@
 <meta name="description" content="Experiential learning projects, a biweekly Diamond Market Watch, and curated AI resources.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=f943ef4b">
+<link rel="stylesheet" href="assets/site.css?v=b0830b8e">
 <script data-goatcounter="https://biz-datalab.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -100,6 +100,11 @@
       <aside class="llm" id="llmBoard" hidden></aside></div>
       <ul class="list" id="resList"></ul>
       <div class="more"><button class="linkbtn" id="resMore" type="button" hidden></button></div>
+      <div class="startups" id="startups" hidden>
+        <h3>AI startups to watch</h3>
+        <p class="startups-intro">Young companies building new AI products and services, with the year each was founded. Newest first; the list grows as new companies appear.</p>
+        <div class="su-grid" id="suList"></div>
+      </div>
     </div>
   </section>
 </main>
@@ -222,6 +227,12 @@ function renderLLM() {
     <ol>${lb.rows.map(row).join("")}</ol><p class="llm-f">Weekly tokens processed through OpenRouter. Usage data through ${esc(fmt(lb.date))}. Updated weekly.</p>`;
   $("llmBoard").hidden = false;
 }
+function renderStartups() {
+  const list = (DATA.startups || []).slice().sort((a, b) => (b.founded || "").localeCompare(a.founded || ""));
+  if (!list.length) return;
+  $("suList").innerHTML = list.map(c => `<article class="su"><div class="su-h"><a class="t" href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener">${esc(c.name)}</a>${c.founded ? `<span class="tag">Founded ${esc(c.founded)}</span>` : ""}</div><p>${esc(c.about)}</p><a class="su-link" href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener">${esc(host(c.url))} ↗</a></article>`).join("");
+  $("startups").hidden = false;
+}
 document.addEventListener("click", ev => { const b = ev.target.closest("#resFilters button"); if (b) { resType = b.dataset.t; resAll = false; renderRes(); } });
 $("resMore").addEventListener("click", () => { resAll = !resAll; renderRes(); });
 $("edPick").addEventListener("change", ev => renderPrices(+ev.target.value));
@@ -230,7 +241,7 @@ $("newsMore").addEventListener("click", () => { newsAll = !newsAll; renderNews()
 fetch("data/site.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
   DATA = Object.assign({ profile: {}, projects: [], resources: [], news: [], editions: [] }, d);
   renderProfile(DATA.profile); renderProjects(DATA.projects);
-  renderPrices(DATA.editions.length - 1); renderNews(); renderRes(); renderLLM();
+  renderPrices(DATA.editions.length - 1); renderNews(); renderRes(); renderLLM(); renderStartups();
 }).catch(() => { $("edTitle").textContent = "Could not load data. Please refresh the page."; $("newsList").innerHTML = ""; });
 </script>
 <script>
