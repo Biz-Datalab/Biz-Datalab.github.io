@@ -396,3 +396,7 @@ footer{padding-block:28px;font-size:.92rem}
 .su p{margin:0;font-size:.92rem;line-height:1.5}
 .su-link{margin-top:auto;font-size:.85rem;font-weight:700;text-decoration:none}
 .su-link:hover{text-decoration:underline}
+.su-news{border-top:1px solid var(--line);padding-top:8px;display:flex;flex-direction:column;gap:3px;font-size:.88rem;line-height:1.4}
+.su-news .label{font-size:.72rem}
+.su-news a{font-weight:700}
+.su-news small{opacity:.8;font-size:.82rem}

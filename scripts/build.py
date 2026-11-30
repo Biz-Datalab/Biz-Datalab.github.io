@@ -249,7 +249,9 @@ def main():
             warnings.append(f"content/ai-startups.md: '{c['title']}' paragraph is over 75 words")
         if not re.fullmatch(r"\d{4}", c.get("founded", "")):
             warnings.append(f"content/ai-startups.md: '{c['title']}' needs a four-digit founded year")
-        startups.append({"name": c["title"], "url": c["link"], "founded": c.get("founded", ""), "about": about})
+        startups.append({"name": c["title"], "url": c["link"], "founded": c.get("founded", ""), "about": about,
+                         "news": c.get("news", ""), "news_url": c.get("news_link", ""),
+                         "news_date": c.get("news_date", ""), "news_note": c.get("news_note", "")})
     editions = build_prices()
 
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)

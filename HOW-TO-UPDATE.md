@@ -115,7 +115,8 @@ OpenRouter's weekly leaderboard. To fix it by hand, edit **content/llm-leaderboa
 The cards below the AI Watch list come from **content/ai-startups.md**. The easiest way to add one is to ask Claude
 with the company's website. To add one by hand, copy the example block in that file and fill in **link**,
 **founded** (four-digit year), and **about** (one paragraph, 75 words or fewer: year founded, where, who, and the
-product or service). Companies with the newest founding year show first.
+product or service). To show a company news item on its card, also fill in **news** (exact headline),
+**news_link**, **news_date**, and **news_note** (one short sentence). Companies with the newest founding year show first.
 
 ---
 

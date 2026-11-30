@@ -55,7 +55,9 @@ guide and the repo disagree, trust the repo and update this guide.
   founded (four-digit year), about (one paragraph, 75 words or fewer, with year founded and product or service; build.py
   warns if longer). Newest founding year first. The owner sends company websites to add over time. Confirm the founding
   year from the company's own site first, otherwise from at least two independent sources; leave out details that
-  cannot be confirmed. No valuations or funding hype.
+  cannot be confirmed. No valuations or funding hype. Optional company news on a card: news (exact headline),
+  news_link, news_date (original announcement date; if the company page shows a later repost date, use the first
+  release, e.g. the PR Newswire date), news_note (one neutral sentence with figures).
 - `index.html`: `renderNews()`, `renderRes()` and `renderStartups()`. `project.html`: project page renderer. `assets/site.css`: styles.
 - `HOW-TO-UPDATE.md`: the owner's own step-by-step guide. Keep it in sync when workflows change.
 

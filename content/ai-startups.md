@@ -4,6 +4,8 @@ Copy the example below, remove the "<!--" and "-->" lines around it, and fill it
 - link: the company's own website
 - founded: the year founded (four digits), confirmed from the company site or a reliable source
 - about: one paragraph, 75 words or fewer: year founded, where, who, and the product or service. Plain and factual.
+- news, news_link, news_date, news_note (optional): a company news item shown on the card. news = the exact headline;
+  news_date = the original announcement date; news_note = one neutral sentence with figures.
 
 <!--
 ## Company name
@@ -16,6 +18,15 @@ Copy the example below, remove the "<!--" and "-->" lines around it, and fill it
 - link: https://thetawave.ai/
 - founded: 2024
 - about: Founded in 2024 and based in New York, ThetaWave AI makes an AI study tool for college students. Users drop in a lecture recording, document, or video, and it produces structured notes, flashcards, quizzes, and mind maps. It also offers real-time lecture transcripts and an AI course assistant, on the web and as iOS and Android apps.
+
+## Knowtex
+- link: https://www.knowtex.ai/
+- founded: 2022
+- about: Founded in 2022 in San Francisco by Stanford AI researchers Caroline Zhang and Jocelyn Kang (backed by Y Combinator), Knowtex makes voice AI tools for clinicians. Its platform listens to doctor-patient visits and drafts clinical notes, billing codes, and orders, and adds chart summaries and a chart-aware assistant. It reports use by more than 70,000 clinicians across 200+ specialties; customers include the University of Rochester and the U.S. Department of Veterans Affairs.
+- news: Knowtex Selected by U.S. Department of Veterans Affairs to Deploy Ambient Clinical AI
+- news_link: https://www.knowtex.ai/resources/knowtex-selected-by-u-s-department-of-veterans-affairs-to-deploy-ambient-clinical-ai
+- news_date: 2025-10-21
+- news_note: Knowtex was awarded a $15 million VA contract to deploy its ambient documentation platform across the VA health system.
 
 ## AfterQuery
 - link: https://www.afterquery.com/

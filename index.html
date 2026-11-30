@@ -7,7 +7,7 @@
 <meta name="description" content="Experiential learning projects, a biweekly Diamond Market Watch, and curated AI resources.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=b0830b8e">
+<link rel="stylesheet" href="assets/site.css?v=745f53a3">
 <script data-goatcounter="https://biz-datalab.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -230,7 +230,7 @@ function renderLLM() {
 function renderStartups() {
   const list = (DATA.startups || []).slice().sort((a, b) => (b.founded || "").localeCompare(a.founded || ""));
   if (!list.length) return;
-  $("suList").innerHTML = list.map(c => `<article class="su"><div class="su-h"><a class="t" href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener">${esc(c.name)}</a>${c.founded ? `<span class="tag">Founded ${esc(c.founded)}</span>` : ""}</div><p>${esc(c.about)}</p><a class="su-link" href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener">${esc(host(c.url))} ↗</a></article>`).join("");
+  $("suList").innerHTML = list.map(c => `<article class="su"><div class="su-h"><a class="t" href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener">${esc(c.name)}</a>${c.founded ? `<span class="tag">Founded ${esc(c.founded)}</span>` : ""}</div><p>${esc(c.about)}</p>${c.news && c.news_url ? `<div class="su-news"><span class="label">News${c.news_date ? " · " + esc(fmt(c.news_date)) : ""}</span><a href="${esc(safeUrl(c.news_url))}" target="_blank" rel="noopener">${esc(c.news)}</a>${c.news_note ? `<small>${esc(c.news_note)}</small>` : ""}</div>` : ""}<a class="su-link" href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener">${esc(host(c.url))} ↗</a></article>`).join("");
   $("startups").hidden = false;
 }
 document.addEventListener("click", ev => { const b = ev.target.closest("#resFilters button"); if (b) { resType = b.dataset.t; resAll = false; renderRes(); } });
