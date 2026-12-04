@@ -1581,6 +1581,26 @@
    "news_note": ""
   },
   {
+   "name": "Cognition",
+   "url": "https://cognition.com/",
+   "founded": "2023",
+   "about": "Founded in 2023 in San Francisco by Scott Wu (CEO), Steven Hao, and Walden Yan, Cognition is an applied AI lab that builds autonomous AI agents for software engineering. Its main product is Devin, which it describes as an autonomous software engineer. In July 2025 it agreed to acquire Windsurf, an AI coding environment (IDE), including its product, technology, and brand.",
+   "news": "",
+   "news_url": "",
+   "news_date": "",
+   "news_note": ""
+  },
+  {
+   "name": "Lovable",
+   "url": "https://lovable.dev/",
+   "founded": "2023",
+   "about": "Founded in 2023 in Stockholm by Anton Osika (CEO) and Fabian Hedin (CTO), Lovable grew out of GPT Engineer, an open-source coding tool Osika released in 2023, and relaunched under the Lovable name in 2024. Its platform builds web apps from plain-language descriptions: users describe what they want, and Lovable writes and updates the software with them in real time. Its stated aim is to let anyone create and maintain web apps using plain English.",
+   "news": "",
+   "news_url": "",
+   "news_date": "",
+   "news_note": ""
+  },
+  {
    "name": "HeyGen",
    "url": "https://www.heygen.com/",
    "founded": "2020",

@@ -43,6 +43,16 @@ Copy the example below, remove the "<!--" and "-->" lines around it, and fill it
 - founded: 2025
 - about: Founded in March 2025 in Palo Alto by Carina Hong and Shubho Sengupta, Axiom Math builds AI for mathematics with formal verification, meaning proofs a computer can check step by step. Its tools include AXLE, an interactive proof environment, and AxiomProver, whose machine-generated proofs of long-standing problems have been posted on arXiv. It also formalizes large bodies of mathematics in the Lean proof language.
 
+## Cognition
+- link: https://cognition.com/
+- founded: 2023
+- about: Founded in 2023 in San Francisco by Scott Wu (CEO), Steven Hao, and Walden Yan, Cognition is an applied AI lab that builds autonomous AI agents for software engineering. Its main product is Devin, which it describes as an autonomous software engineer. In July 2025 it agreed to acquire Windsurf, an AI coding environment (IDE), including its product, technology, and brand.
+
+## Lovable
+- link: https://lovable.dev/
+- founded: 2023
+- about: Founded in 2023 in Stockholm by Anton Osika (CEO) and Fabian Hedin (CTO), Lovable grew out of GPT Engineer, an open-source coding tool Osika released in 2023, and relaunched under the Lovable name in 2024. Its platform builds web apps from plain-language descriptions: users describe what they want, and Lovable writes and updates the software with them in real time. Its stated aim is to let anyone create and maintain web apps using plain English.
+
 ## HeyGen
 - link: https://www.heygen.com/
 - founded: 2020
