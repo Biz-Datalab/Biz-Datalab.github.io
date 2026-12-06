@@ -7,7 +7,7 @@
 <meta name="description" content="Experiential learning projects, a biweekly Diamond Market Watch, and curated AI resources.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=745f53a3">
+<link rel="stylesheet" href="assets/site.css?v=5ea18436">
 <script data-goatcounter="https://biz-datalab.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -100,6 +100,12 @@
       <aside class="llm" id="llmBoard" hidden></aside></div>
       <ul class="list" id="resList"></ul>
       <div class="more"><button class="linkbtn" id="resMore" type="button" hidden></button></div>
+      <div class="events" id="aiEvents" hidden>
+        <div class="ev-h"><h3>Bay Area AI events</h3><span class="ev-wk" id="evWeek"></span></div>
+        <p class="ev-intro">Selected in-person AI events in San Francisco and Silicon Valley that are useful for startup founders and students: demo days, pitch nights, founder-investor meetups, and hackathons. Many require registration and host approval. Updated weekly.</p>
+        <div class="ev-grid"><ol class="ev-list" id="evList"></ol>
+          <div class="ev-src"><span class="label">Where to find more</span><ul id="evSrc"></ul></div></div>
+      </div>
       <div class="startups" id="startups" hidden>
         <h3>AI startups to watch</h3>
         <p class="startups-intro">Young companies building new AI products and services, with the year each was founded. Newest first; the list grows as new companies appear.</p>
@@ -227,6 +233,15 @@ function renderLLM() {
     <ol>${lb.rows.map(row).join("")}</ol><p class="llm-f">Weekly tokens processed through OpenRouter. Usage data through ${esc(fmt(lb.date))}. Updated weekly.</p>`;
   $("llmBoard").hidden = false;
 }
+function renderEvents() {
+  const ev = DATA.events;
+  if (!ev || !ev.picks || !ev.picks.length) return;
+  const dd = d => new Date(d + "T12:00:00");
+  $("evWeek").textContent = ev.week_start ? `Week of ${fmt(ev.week_start, { month: "short", day: "numeric" })} – ${fmt(ev.week_end, { month: "short", day: "numeric", year: "numeric" })}` : "";
+  $("evList").innerHTML = ev.picks.map(p => `<li><span class="ev-d"><b>${esc(dd(p.date).toLocaleDateString("en-US", { weekday: "short" }))}</b>${esc(fmt(p.date, { month: "short", day: "numeric" }))}</span><div><a class="t" href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener">${esc(p.title)}</a><small>${esc(p.host)} · ${esc(p.city)}</small></div></li>`).join("");
+  $("evSrc").innerHTML = (ev.sources || []).map(s => `<li><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name)} ↗</a><small>${esc(s.note)}</small></li>`).join("");
+  $("aiEvents").hidden = false;
+}
 function renderStartups() {
   const list = (DATA.startups || []).slice().sort((a, b) => (b.founded || "").localeCompare(a.founded || ""));
   if (!list.length) return;
@@ -241,7 +256,7 @@ $("newsMore").addEventListener("click", () => { newsAll = !newsAll; renderNews()
 fetch("data/site.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
   DATA = Object.assign({ profile: {}, projects: [], resources: [], news: [], editions: [] }, d);
   renderProfile(DATA.profile); renderProjects(DATA.projects);
-  renderPrices(DATA.editions.length - 1); renderNews(); renderRes(); renderLLM(); renderStartups();
+  renderPrices(DATA.editions.length - 1); renderNews(); renderRes(); renderLLM(); renderEvents(); renderStartups();
 }).catch(() => { $("edTitle").textContent = "Could not load data. Please refresh the page."; $("newsList").innerHTML = ""; });
 </script>
 <script>

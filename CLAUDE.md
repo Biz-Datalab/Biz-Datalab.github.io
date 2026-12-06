@@ -58,6 +58,13 @@ guide and the repo disagree, trust the repo and update this guide.
   cannot be confirmed. No valuations or funding hype. Optional company news on a card: news (exact headline),
   news_link, news_date (original announcement date; if the company page shows a later repost date, use the first
   release, e.g. the PR Newswire date), news_note (one neutral sentence with figures).
+- `content/ai-events.md`: "Bay Area AI events" panel between the AI Watch list and the startup cards (`renderEvents()`).
+  Fields: updated, week (`YYYY-MM-DD to YYYY-MM-DD`, Monday to Sunday), `## Picks` lines
+  `date | exact event title | host | city | link` (4 to 6 in-person Bay Area AI events useful to founders), and
+  `## Sources` lines `name | link | short note` (owner-approved calendars; change only when asked). Confirm each pick's
+  title on its own page and its date on the event page or on two independent listings (Luma pages often hide the date
+  from fetches; the Bay Area Founders Club weekly post lists exact dates). Leave out events that cannot be confirmed.
+  Updated by the weekly scheduled task "Weekly Bay Area AI events" (Sundays 3:43 pm Pacific).
 - `index.html`: `renderNews()`, `renderRes()` and `renderStartups()`. `project.html`: project page renderer. `assets/site.css`: styles.
 - `HOW-TO-UPDATE.md`: the owner's own step-by-step guide. Keep it in sync when workflows change.
 

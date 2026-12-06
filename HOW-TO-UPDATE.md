@@ -120,6 +120,16 @@ product or service). To show a company news item on its card, also fill in **new
 
 ---
 
+## 9. Bay Area AI events (AI Watch)
+
+The "Bay Area AI events" panel (between the AI Watch list and the startup cards) comes from **content/ai-events.md**.
+A scheduled task refreshes it every Sunday afternoon with 4 to 6 picks for the coming week. To add an event you
+found (for example on SEAMATE), send Claude the event link, or add a line under **## Picks** by hand:
+`- YYYY-MM-DD | exact event title | host | city | event link`, and keep the dates inside the **week** line.
+The "Where to find more" calendars are under **## Sources** and change only when you ask.
+
+---
+
 ## If something goes wrong
 
 - **Red cross in the Actions tab:** click it, then click "build" to see the message.

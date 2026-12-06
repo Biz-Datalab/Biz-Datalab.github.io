@@ -226,6 +226,46 @@ def build_leaderboard():
     return lb
 
 
+def build_events():
+    path = os.path.join(ROOT, "content", "ai-events.md")
+    if not os.path.exists(path):
+        return None
+    ev = {"updated": "", "week_start": "", "week_end": "", "picks": [], "sources": []}
+    section = ""
+    for line in read(path).splitlines():
+        if line.startswith("## "):
+            section = line[3:].strip().lower()
+            continue
+        m = re.match(r"-\s*updated:\s*(\d{4}-\d{2}-\d{2})\s*$", line)
+        if m:
+            ev["updated"] = m.group(1)
+            continue
+        m = re.match(r"-\s*week:\s*(\d{4}-\d{2}-\d{2})\s+to\s+(\d{4}-\d{2}-\d{2})\s*$", line)
+        if m:
+            ev["week_start"], ev["week_end"] = m.group(1), m.group(2)
+            continue
+        if not line.startswith("- "):
+            continue
+        parts = [x.strip() for x in line[2:].split("|")]
+        if section == "picks":
+            if len(parts) == 5 and re.fullmatch(r"\d{4}-\d{2}-\d{2}", parts[0]) and parts[4].startswith("http"):
+                ev["picks"].append({"date": parts[0], "title": parts[1], "host": parts[2], "city": parts[3], "url": parts[4]})
+            else:
+                warnings.append(f"content/ai-events.md: bad pick line: {line[:60]}")
+        elif section == "sources":
+            if len(parts) == 3 and parts[1].startswith("http"):
+                ev["sources"].append({"name": parts[0], "url": parts[1], "note": parts[2]})
+            else:
+                warnings.append(f"content/ai-events.md: bad source line: {line[:60]}")
+    ev["picks"].sort(key=lambda x: x["date"])
+    if not ev["updated"] or not ev["week_start"] or not ev["picks"]:
+        warnings.append("content/ai-events.md: needs updated, week, and at least one pick")
+    for p in ev["picks"]:
+        if ev["week_start"] and not (ev["week_start"] <= p["date"] <= ev["week_end"]):
+            warnings.append(f"content/ai-events.md: '{p['title']}' is outside the week")
+    return ev
+
+
 def main():
     cdir = os.path.join(ROOT, "content")
     profile = parse_fields(os.path.join(cdir, "profile.md"))
@@ -256,7 +296,7 @@ def main():
 
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     site = {"profile": profile, "projects": projects, "resources": resources, "news": news, "editions": editions,
-            "leaderboard": build_leaderboard(), "startups": startups}
+            "leaderboard": build_leaderboard(), "startups": startups, "events": build_events()}
     with open(os.path.join(ROOT, "data", "site.json"), "w", encoding="utf-8") as f:
         json.dump(site, f, ensure_ascii=False, indent=1)
     stamp_assets()

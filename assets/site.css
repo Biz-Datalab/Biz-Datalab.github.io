@@ -385,6 +385,26 @@ footer{padding-block:28px;font-size:.92rem}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .llm .tk em.up{color:#5cc983}:root:not([data-theme="light"]) .llm .tk em.dn{color:#f28b82}}
 @media (max-width:860px){.ai-top{grid-template-columns:minmax(0,1fr);gap:20px}}
 @media (max-width:480px){.llm ol{grid-template-columns:minmax(0,1fr);grid-auto-flow:row;grid-template-rows:none}.llm li:nth-child(5){border-bottom:1px solid var(--line)}}
+/* Bay Area AI events (AI Watch) */
+.events{margin-top:40px;border:1px solid var(--line);border-top:3px solid var(--ink);background:var(--bg);padding:18px 22px}
+.ev-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.ev-h h3{font-size:1.25rem;margin:0}
+.ev-wk{font-size:.85rem;font-weight:700;opacity:.75}
+.ev-intro{opacity:.8;margin:4px 0 14px;max-width:80ch;font-size:.92rem}
+.ev-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:start}
+.ev-list{list-style:none;margin:0;padding:0}
+.ev-list li{display:grid;grid-template-columns:58px minmax(0,1fr);gap:12px;align-items:start;padding:9px 0;border-bottom:1px solid var(--line)}
+.ev-list li:last-child{border-bottom:0}
+.ev-d{background:var(--chip);text-align:center;font-size:.78rem;line-height:1.25;padding:5px 2px;border-radius:3px}
+.ev-d b{display:block;text-transform:uppercase;letter-spacing:.06em;font-size:.72rem}
+.ev-list .t{font-weight:700;font-size:.95rem;line-height:1.35}
+.ev-list small,.ev-src small{display:block;font-size:.8rem;opacity:.75;line-height:1.35}
+.ev-src{border-left:1px solid var(--line);padding-left:22px}
+.ev-src ul{list-style:none;margin:6px 0 0;padding:0}
+.ev-src li{padding:6px 0}
+.ev-src a{font-weight:700;font-size:.9rem;text-decoration:none}
+.ev-src a:hover{text-decoration:underline}
+@media (max-width:760px){.ev-grid{grid-template-columns:minmax(0,1fr);gap:16px}.ev-src{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:12px}}
 /* AI startups to watch (AI Watch) */
 .startups{margin-top:40px}
 .startups h3{font-size:1.25rem;margin:0 0 4px}

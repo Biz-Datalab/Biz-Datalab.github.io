@@ -1610,5 +1610,84 @@
    "news_date": "",
    "news_note": ""
   }
- ]
+ ],
+ "events": {
+  "updated": "2026-12-06",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
+  "picks": [
+   {
+    "date": "2026-12-07",
+    "title": "Physical AI Founder × Funder: San Francisco",
+    "host": "House of 434",
+    "city": "San Francisco",
+    "url": "https://luma.com/houseof-voa4"
+   },
+   {
+    "date": "2026-12-09",
+    "title": "AI INFRA SUMMIT 6",
+    "host": "IgniteGTM",
+    "city": "San Francisco",
+    "url": "https://luma.com/aiinfra6"
+   },
+   {
+    "date": "2026-12-09",
+    "title": "Llama Lounge 28: The AI Startup Event Series @ Adobe SF",
+    "host": "Llama Lounge (Jeremiah Owyang)",
+    "city": "San Francisco",
+    "url": "https://luma.com/llamalounge28"
+   },
+   {
+    "date": "2026-12-10",
+    "title": "Built for ChatGPT Hackathon",
+    "host": "OpenAI and Cerebral Valley",
+    "city": "San Francisco",
+    "url": "https://cerebralvalley.ai/e/openai-built-for-chatgpt-sf-hackathon"
+   },
+   {
+    "date": "2026-12-10",
+    "title": "Female Founders Demo Day and Holiday Mixer",
+    "host": "AI Valley",
+    "city": "San Francisco",
+    "url": "https://luma.com/aivalley-6grj"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Bay Area Founders Club",
+    "url": "https://bayareafoundersclub.substack.com/",
+    "note": "Weekly email of curated Bay Area startup and AI events"
+   },
+   {
+    "name": "SEAMATE",
+    "url": "https://luma.com/seamate",
+    "note": "Founders, builders, and investors in AI, startups, and global markets"
+   },
+   {
+    "name": "Bond AI",
+    "url": "https://luma.com/genai-sf",
+    "note": "Large in-person AI community in San Francisco and the Bay Area"
+   },
+   {
+    "name": "Cerebral Valley",
+    "url": "https://cerebralvalley.ai/events",
+    "note": "AI hackathons, meetups, and conferences"
+   },
+   {
+    "name": "AI Tinkerers San Francisco",
+    "url": "https://sf.aitinkerers.org/",
+    "note": "Hands-on builder demos, no sales pitches"
+   },
+   {
+    "name": "TechEquity AI community",
+    "url": "https://luma.com/techequity-ai-community",
+    "note": "Community calendar of AI events across Silicon Valley"
+   },
+   {
+    "name": "Luma: AI in San Francisco",
+    "url": "https://luma.com/discover/sf/ai",
+    "note": "The full Luma listing of San Francisco AI events"
+   }
+  ]
+ }
 }
