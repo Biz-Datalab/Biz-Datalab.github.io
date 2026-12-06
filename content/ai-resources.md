@@ -12,6 +12,12 @@ The newest date shows first on the site. Type is Video, Article, or Paper. Only 
 - date: 2026-11-01
 -->
 
+## Local AI Explained: The Full Beginner Course (Master In 25 Minutes)
+- link: https://www.youtube.com/watch?v=VpT5qgkP2cU
+- type: Video
+- source: Bart Explains Local AI
+- date: 2026-11-14
+
 ## Mathematicians astounded by AI and human-written proofs of iconic Riemann hypothesis
 - link: https://www.nature.com/articles/d41586-026-03812-7
 - type: Article
