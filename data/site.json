@@ -1644,44 +1644,30 @@
   }
  ],
  "events": {
-  "updated": "2026-12-06",
-  "week_start": "2026-12-07",
-  "week_end": "2026-12-13",
+  "updated": "2026-12-13",
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
   "picks": [
    {
-    "date": "2026-12-07",
-    "title": "Physical AI Founder × Funder: San Francisco",
-    "host": "House of 434",
+    "date": "2026-12-14",
+    "title": "Agents in 2027 and Beyond",
+    "host": "OSS4AI",
     "city": "San Francisco",
-    "url": "https://luma.com/houseof-voa4"
+    "url": "https://builder.aws.com/connect/event/3e17718a-87b2-38fa-993b-9c51c9bb2cd2"
    },
    {
-    "date": "2026-12-09",
-    "title": "AI INFRA SUMMIT 6",
-    "host": "IgniteGTM",
+    "date": "2026-12-15",
+    "title": "Agentic AI Hackathon 2.0 - SF",
+    "host": "Devnovate",
     "city": "San Francisco",
-    "url": "https://luma.com/aiinfra6"
+    "url": "https://luma.com/12545fxr"
    },
    {
-    "date": "2026-12-09",
-    "title": "Llama Lounge 28: The AI Startup Event Series @ Adobe SF",
-    "host": "Llama Lounge (Jeremiah Owyang)",
+    "date": "2026-12-15",
+    "title": "Physical AI Deployers Night: How CVCs Invest and Partner in 2027",
+    "host": "Raisable and TDK Ventures",
     "city": "San Francisco",
-    "url": "https://luma.com/llamalounge28"
-   },
-   {
-    "date": "2026-12-10",
-    "title": "Built for ChatGPT Hackathon",
-    "host": "OpenAI and Cerebral Valley",
-    "city": "San Francisco",
-    "url": "https://cerebralvalley.ai/e/openai-built-for-chatgpt-sf-hackathon"
-   },
-   {
-    "date": "2026-12-10",
-    "title": "Female Founders Demo Day and Holiday Mixer",
-    "host": "AI Valley",
-    "city": "San Francisco",
-    "url": "https://luma.com/aivalley-6grj"
+    "url": "https://luma.com/mb5wmp9w"
    }
   ],
   "sources": [

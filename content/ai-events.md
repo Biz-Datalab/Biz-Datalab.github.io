@@ -8,15 +8,13 @@ Shown in AI Watch as "Bay Area AI events". Updated once a week (scheduled task "
   Leave out any event whose date cannot be confirmed.
 - Sources: the calendars to check for more events. `- name | link | one short line`. Change only when the owner asks.
 
-- updated: 2026-12-06
-- week: 2026-12-07 to 2026-12-13
+- updated: 2026-12-13
+- week: 2026-12-14 to 2026-12-20
 
 ## Picks
-- 2026-12-07 | Physical AI Founder × Funder: San Francisco | House of 434 | San Francisco | https://luma.com/houseof-voa4
-- 2026-12-09 | AI INFRA SUMMIT 6 | IgniteGTM | San Francisco | https://luma.com/aiinfra6
-- 2026-12-09 | Llama Lounge 28: The AI Startup Event Series @ Adobe SF | Llama Lounge (Jeremiah Owyang) | San Francisco | https://luma.com/llamalounge28
-- 2026-12-10 | Built for ChatGPT Hackathon | OpenAI and Cerebral Valley | San Francisco | https://cerebralvalley.ai/e/openai-built-for-chatgpt-sf-hackathon
-- 2026-12-10 | Female Founders Demo Day and Holiday Mixer | AI Valley | San Francisco | https://luma.com/aivalley-6grj
+- 2026-12-14 | Agents in 2027 and Beyond | OSS4AI | San Francisco | https://builder.aws.com/connect/event/3e17718a-87b2-38fa-993b-9c51c9bb2cd2
+- 2026-12-15 | Agentic AI Hackathon 2.0 - SF | Devnovate | San Francisco | https://luma.com/12545fxr
+- 2026-12-15 | Physical AI Deployers Night: How CVCs Invest and Partner in 2027 | Raisable and TDK Ventures | San Francisco | https://luma.com/mb5wmp9w
 
 ## Sources
 - Bay Area Founders Club | https://bayareafoundersclub.substack.com/ | Weekly email of curated Bay Area startup and AI events
