@@ -6,7 +6,7 @@
 <title>Project · Biz Data Lab</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=5ea18436">
+<link rel="stylesheet" href="assets/site.css?v=8f2b0c67">
 <script data-goatcounter="https://biz-datalab.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -81,6 +81,7 @@ function renderBrief(p) {
     const sec = S[k];
     out.push(band(head(k === "acknowledgments" ? "Thank you" : "Project", sec.name) + `<div class="generic">${sec.intro ? `<p>${esc(sec.intro)}</p>` : ""}<div class="prose">${paras(sec)}</div></div>`, true));
   });
+  if (p.footnote) out.push(band(`<p class="footnote">${mdLinks(p.footnote)}</p>`));
   $("page").innerHTML = out.join("");
 }
 

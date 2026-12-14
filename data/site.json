@@ -944,6 +944,115 @@
    "students": "Viridiana Guillen, Jacobee Bun, Amna Blouch, Christina Johnson, and Caylen Walker",
    "summary": "In the age of streaming, what makes a college student love one movie genre over another? A student team surveyed Pacific students about their viewing habits, moods, and what shapes their choices, then used analytics to explain and predict favorite genres. Gender, personality, the feeling students want from a movie, and who they watch with turned out to matter more than trailers or social media, insights that streaming platforms and marketers can use to reach this core audience.",
    "order_num": 7.0
+  },
+  {
+   "slug": "49ers-ticket-sales",
+   "title": "Identifying Trends within the San Francisco 49ers Ticket Sales & Marketing Patterns",
+   "sections": {
+    "domain knowledge": {
+     "name": "Domain knowledge",
+     "items": [],
+     "subs": [
+      {
+       "title": "Key measures",
+       "bullets": [],
+       "text": "The team tracked ticketed attendance, secondary-market ticket prices, projected revenue by opponent, and attendance by weather, opponent, and promotional night, along with ticket demand and social media engagement for each marketing campaign."
+      }
+     ]
+    },
+    "research question": {
+     "name": "Research question",
+     "items": [
+      [
+       "Which factors change ticket sales and attendance for the 49ers, and what matters most to fans when they buy tickets? The team expected social media campaigns and strong or rival opponents to lift demand, and tested how weather and temperature affect attendance."
+      ]
+     ],
+     "subs": []
+    },
+    "student work": {
+     "name": "Student work",
+     "items": [],
+     "subs": [
+      {
+       "title": "Game-by-game dataset",
+       "bullets": [],
+       "text": "One row per home game across the 2024 and 2025 seasons: date, kickoff time, opponent, paid attendance, share of capacity, prime-time or standard slot, and weather conditions.",
+       "size": "wide",
+       "images": [
+        "projects/49ers-ticket-sales/ticket-data.png"
+       ]
+      },
+      {
+       "title": "Campaign type and ticket price",
+       "bullets": [],
+       "text": "Playoff-priority and rivalry campaigns had the highest average secondary-market prices, about $520 and $373, compared with about $269 for games with no promotion.",
+       "images": [
+        "projects/49ers-ticket-sales/campaign-ticket-price.png"
+       ]
+      },
+      {
+       "title": "Social media engagement by campaign",
+       "bullets": [],
+       "text": "The same two campaigns also drew the most engagement (likes, shares, and comments), linking online interest to ticket value.",
+       "images": [
+        "projects/49ers-ticket-sales/campaign-engagement.png"
+       ]
+      },
+      {
+       "title": "Rivalry and prime-time premiums",
+       "bullets": [],
+       "text": "Prime-time games averaged about $394 per ticket versus $282 for daytime games, and rivalry games about $376 versus $272.",
+       "images": [
+        "projects/49ers-ticket-sales/rivalry-primetime-premiums.png"
+       ]
+      },
+      {
+       "title": "Price floors by seat category",
+       "bullets": [],
+       "text": "Average price floors were about $155 in the upper bowl, $219 in the lower bowl, and $564 at club level.",
+       "images": [
+        "projects/49ers-ticket-sales/seat-category-prices.png"
+       ]
+      },
+      {
+       "title": "Attendance by temperature",
+       "bullets": [],
+       "text": "Average paid attendance was highest in cooler weather (40–49°F) and stayed above 70,000 in every temperature range.",
+       "size": "wide",
+       "images": [
+        "projects/49ers-ticket-sales/attendance-temperature.png"
+       ]
+      }
+     ],
+     "intro": "Selected figures from the students' final report."
+    },
+    "for instructors": {
+     "name": "For instructors",
+     "items": [
+      [
+       "This project can be adapted to other sports teams, venues, or events where attendance, pricing, and marketing data are public. Detailed assignment instructions are available on request, and you are welcome to contact me."
+      ]
+     ],
+     "subs": []
+    }
+   },
+   "section_order": [
+    "domain knowledge",
+    "research question",
+    "student work",
+    "for instructors"
+   ],
+   "type": "group",
+   "label": "Student group project",
+   "badge": "student",
+   "order": "8",
+   "layout": "brief",
+   "year": "2026",
+   "image": "projects/49ers-ticket-sales/campaign-ticket-price.png",
+   "students": "Bryce McKenzie, Danny Croxall, Kevin Ivanov, Kelea Saxton Vaka, Jordyn Flores, and Rylan Evans",
+   "summary": "What drives demand for San Francisco 49ers home games? A student team in BUSI 150 compiled game-by-game data on paid attendance, secondary-market ticket prices, weather, opponents, promotional campaigns, and social media engagement, then used descriptive, comparative, and regression analysis to see which factors matter most. Opponent prestige and divisional history were the strongest drivers of ticket value: playoff and rivalry campaigns commanded the highest prices and the most social media engagement. Attendance stayed high in every weather condition, suggesting fans treat a 49ers game as a weather-proof experience.",
+   "footnote": "For detailed report, please contact Prof. Huang at ESB.",
+   "order_num": 8.0
   }
  ],
  "resources": [
