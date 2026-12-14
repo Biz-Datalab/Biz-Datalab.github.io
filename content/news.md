@@ -142,3 +142,24 @@ Title = the article's exact original headline. Date = the date shown on the page
 - date: 2026-12-07
 - category: market
 - takeaway: Christie's, De Beers and Diacore unveiled the 1,098-carat "Botswana Star," the fourth-largest gem-quality rough diamond known, which is expected to yield a polished stone of more than 250 carats for auction at Christie's Geneva in November 2027.
+
+## Richemont Ends Its Efforts to Buy De Beers Share – Sources
+- link: https://rapaport.com/news/richemont-ends-its-efforts-to-buy-de-beers-share-sources/
+- source: Rapaport
+- date: 2026-12-08
+- category: market
+- takeaway: Two sources told Rapaport that Richemont has withdrawn from the Global Diamond Consortium bid for Anglo American's 85% stake in De Beers, a sale process that has run for more than two and a half years.
+
+## Diamond, gold jewellery exports decline in November amid uneven global demand
+- link: https://dailypioneer.com/business/diamond-gold-jewellery-exports-decline-in-november-amid-uneven-global-demand
+- source: The Pioneer (Press Trust of India)
+- date: 2026-12-14
+- category: market
+- takeaway: India's gem and jewellery exports fell 11.07% to $2.25 billion in November, with cut and polished diamond exports down 20.05% to $735.36 million, while April–November exports were up 5.79% to $19.98 billion.
+
+## Kara raises $8.2M to cool AI chips with lab-grown diamonds
+- link: https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds
+- source: TechCrunch
+- date: 2026-12-14
+- category: ai
+- takeaway: Lab-grown progress: Startup Kara raised an $8.2 million seed round to use lab-grown diamond, roughly five times better than copper at conducting heat, to cool AI chips; a June 2026 study found a diamond heat spreader cut chiplet temperatures by more than 20°C.
