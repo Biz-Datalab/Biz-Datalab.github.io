@@ -12,6 +12,8 @@ This project uses the short "brief" layout (see diamond-pricing.md). In "Student
 - image: projects/49ers-ticket-sales/campaign-ticket-price.png
 - students: Bryce McKenzie, Danny Croxall, Kevin Ivanov, Kelea Saxton Vaka, Jordyn Flores, and Rylan Evans
 - summary: What drives demand for San Francisco 49ers home games? A student team in BUSI 150 compiled game-by-game data on paid attendance, secondary-market ticket prices, weather, opponents, promotional campaigns, and social media engagement, then used descriptive, comparative, and regression analysis to see which factors matter most. Opponent prestige and divisional history were the strongest drivers of ticket value: playoff and rivalry campaigns commanded the highest prices and the most social media engagement. Attendance stayed high in every weather condition, suggesting fans treat a 49ers game as a weather-proof experience.
+- hero: projects/49ers-ticket-sales/attendance-temperature.png
+- hero_caption: Attendance by temperature: average paid attendance was highest in cooler weather (40–49°F) and stayed above 70,000 in every temperature range.
 - footnote: For detailed report, please contact Prof. Huang at ESB.
 
 ## Domain knowledge
@@ -44,11 +46,6 @@ This project uses the short "brief" layout (see diamond-pricing.md). In "Student
 ### Price floors by seat category
 - text: Average price floors were about $155 in the upper bowl, $219 in the lower bowl, and $564 at club level.
 - image: projects/49ers-ticket-sales/seat-category-prices.png
-
-### Attendance by temperature
-- text: Average paid attendance was highest in cooler weather (40–49°F) and stayed above 70,000 in every temperature range.
-- image: projects/49ers-ticket-sales/attendance-temperature.png
-- size: wide
 
 ## For instructors
 - This project can be adapted to other sports teams, venues, or events where attendance, pricing, and marketing data are public. Detailed assignment instructions are available on request, and you are welcome to contact me.

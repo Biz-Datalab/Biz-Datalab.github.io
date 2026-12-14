@@ -33,6 +33,7 @@ guide and the repo disagree, trust the repo and update this guide.
   In a brief-layout "Student work" item, `- size: wide` shows it full width; `- size: side` puts the text on the left and
   the image on the right, full width (stacks on phones).
   A top-level `- footnote:` field (brief layout) adds a small italic note at the bottom of the project page.
+  `- hero:` (with optional `- hero_caption:`) shows an image to the right of the brief-layout introduction.
 - `content/news.md`: Industry News. Fields: link, source, date, category (prices | market | ai), takeaway.
 - `content/ai-resources.md`: AI Watch. Fields: link, type (Video | Article | Paper), source, date, comment.
   The owner also adds items through the GitHub issue form (`.github/ISSUE_TEMPLATE/ai-watch.yml`).
