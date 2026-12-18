@@ -64,12 +64,12 @@ A line "- intro: ..." directly under a section heading adds an introductory sent
 - text: A training framework for Solar Light Product Assembly Technicians, with a plan to grow it into a high school summer camp, plus an AI-assisted marketing lecture for local workforce development.
 
 ## Preparing for a classroom pilot
-- intro: The next step brings THRIVE into the classroom. We are preparing a first classroom pilot of "Take It to Market," a course model in which students learn AI by doing it: AI is built into every step of a real business workflow, and what three student researchers did in one funded year, a whole class can do.
+- intro: The next step brings THRIVE into the classroom. We are preparing a first classroom pilot of AI assignments modeled on the workflow our student researchers tested in this project. Students follow the same five steps to take a product to market. Along the way, they learn how AI works, use AI tools at each step, and critically evaluate what AI produces.
 - photo: projects/thrive/ai-in-business-practice-poster.jpg
 - caption: "AI in Business Practice" poster, University of the Pacific.
 - Learn the industry: AI finds and summarizes research, and students write a background report.
-- Analyze the market: AI writes code to collect and clean data, and students build a dataset and dashboard.
-- Understand customers: AI pre-tests surveys and codes answers, and students build segment profiles.
+- Analyze the market: AI assists with data collection and preparation, and students build a dataset and dashboard.
+- Understand customers: AI assists with surveys and customer insights, and students build segment profiles.
 - Build a lead agent: AI agents find and rank prospects, and students deliver a ranked lead list.
 - Pitch and take action: AI helps build the website, video, and pitch, and students run outreach and pilots.
 
