@@ -203,3 +203,9 @@ The newest date shows first on the site. Type is Video, Article, or Paper. Only 
 - type: Article
 - source: Anthropic
 - date: 2026-09-23
+
+## AI 10X in 2027
+- link: https://blog.eladgil.com/p/ai-10x-in-2027
+- type: Article
+- source: Elad Gil
+- date: 2026-12-17
