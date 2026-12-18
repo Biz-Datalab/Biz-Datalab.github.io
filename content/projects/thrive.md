@@ -65,8 +65,8 @@ A line "- intro: ..." directly under a section heading adds an introductory sent
 
 ## Preparing for a classroom pilot
 - intro: The next step brings THRIVE into the classroom. We are preparing a first classroom pilot of "Take It to Market," a course model in which students learn AI by doing it: AI is built into every step of a real business workflow, and what three student researchers did in one funded year, a whole class can do.
-- photo: projects/thrive/take-it-to-market-poster.jpg
-- caption: "Take It to Market" poster, University of the Pacific AI Showcase & Symposium, November 12, 2026.
+- photo: projects/thrive/ai-in-business-practice-poster.jpg
+- caption: "AI in Business Practice" poster, University of the Pacific.
 - Learn the industry: AI finds and summarizes research, and students write a background report.
 - Analyze the market: AI writes code to collect and clean data, and students build a dataset and dashboard.
 - Understand customers: AI pre-tests surveys and codes answers, and students build segment profiles.
