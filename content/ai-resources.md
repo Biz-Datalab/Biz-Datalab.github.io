@@ -12,6 +12,12 @@ The newest date shows first on the site. Type is Video, Article, or Paper. Only 
 - date: 2026-11-01
 -->
 
+## More Students Use AI for Homework, and More Believe It Harms Critical Thinking: Selected Findings from the American Youth Panel
+- link: https://www.rand.org/pubs/research_reports/RRA4742-1.html
+- type: Article
+- source: RAND
+- date: 2026-03-17
+
 ## Anthropic & the Future of AI: Claude, Claude Code, Programming & Agents | Lex Fridman Podcast #507
 - link: https://www.youtube.com/watch?v=Ghu6Od2nCuA
 - type: Video
