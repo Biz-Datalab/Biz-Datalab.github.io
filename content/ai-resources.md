@@ -12,6 +12,12 @@ The newest date shows first on the site. Type is Video, Article, or Paper. Only 
 - date: 2026-11-01
 -->
 
+## Anthropic & the Future of AI: Claude, Claude Code, Programming & Agents | Lex Fridman Podcast #507
+- link: https://www.youtube.com/watch?v=Ghu6Od2nCuA
+- type: Video
+- source: Lex Fridman
+- date: 2026-12-20
+
 ## Local AI Explained: The Full Beginner Course (Master In 25 Minutes)
 - link: https://www.youtube.com/watch?v=VpT5qgkP2cU
 - type: Video
