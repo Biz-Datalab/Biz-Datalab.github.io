@@ -152,12 +152,22 @@ const PTYPES = [
 const PTYPE_LABEL = { funded: "Funded research project", group: "Student group project", individual: "Individual research" };
 let PFILTER = "all", PSHOWALL = false;
 const PFIRST = 6;
+/* Home-page rotation: projects with "pin: yes" always come first. The other projects
+   (in "order" sequence) share the remaining spots; every Monday (00:00 UTC) the window moves
+   forward by 4, so each project reaches the first page in turn. Week 0 starts 2026-12-28. */
+const ROT_START = Date.UTC(2026, 11, 28), ROT_SLOTS = 4;
+function rotateProjects(list) {
+  const pin = list.filter(p => /^(yes|true)$/i.test(p.pin || "")), pool = list.filter(p => !pin.includes(p));
+  if (pool.length <= ROT_SLOTS) return pin.concat(pool);
+  const wk = Math.max(0, Math.floor((Date.now() - ROT_START) / 6048e5)), s = (wk * ROT_SLOTS) % pool.length;
+  return pin.concat(pool.slice(s), pool.slice(0, s));
+}
 function renderProjects(list) {
   const count = k => list.filter(p => p.type === k).length;
   $("projTypes").innerHTML = PTYPES.map(([k, t, d]) => { const n = count(k);
     return `<button type="button" data-k="${k}" aria-pressed="${PFILTER === k}"${n ? "" : " disabled"}><b>${t}</b><p>${d}</p><small>${n ? n + (n > 1 ? " projects" : " project") + (PFILTER === k ? " · showing" : " · show") : "Coming soon"}</small></button>`; }).join("");
   $("projTypes").querySelectorAll("button").forEach(b => b.onclick = () => { PFILTER = PFILTER === b.dataset.k ? "all" : b.dataset.k; PSHOWALL = false; renderProjects(list); });
-  const shown = list.filter(p => PFILTER === "all" || p.type === PFILTER);
+  const shown = PFILTER === "all" ? rotateProjects(list) : list.filter(p => p.type === PFILTER);
   const visible = PSHOWALL ? shown : shown.slice(0, PFIRST);
   $("projList").innerHTML = visible.map(p => {
     const url = `project.html?p=${encodeURIComponent(p.slug)}`;

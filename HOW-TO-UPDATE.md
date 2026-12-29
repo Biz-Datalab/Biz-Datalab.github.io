@@ -67,6 +67,11 @@ or `student` (grey), and `- label:` to the words shown, e.g. `- label: Capstone 
 On the home page, projects show as a grid of small cards. The first 6 are shown, with a "Show all" link for the rest,
 and the three type boxes above the grid filter the cards.
 
+**Weekly rotation:** projects with `- pin: yes` (now the Solar Light and Pricing Diamonds projects) always fill the first
+spots. All other projects take turns in the remaining 4 spots, in `- order:` sequence: every Monday the window moves on by
+4 projects, so every project reaches the first page in turn. A new project joins the rotation automatically; give it the
+next `- order:` number. To keep a project on the first page permanently, add `- pin: yes`.
+
 **Add a new project**
 1. Open the project file that matches the style you want (see above), select all the text, and copy it.
 2. In **content/projects/**, choose **Add file → Create new file**. Name it with a short word, e.g. `retail-pricing.md`.

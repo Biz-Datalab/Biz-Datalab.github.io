@@ -34,6 +34,10 @@ guide and the repo disagree, trust the repo and update this guide.
   the image on the right, full width (stacks on phones).
   A top-level `- footnote:` field (brief layout) adds a small italic note at the bottom of the project page.
   `- hero:` (with optional `- hero_caption:`) shows an image to the right of the brief-layout introduction.
+- Home-page project rotation (owner decision, 2026-12-29): `rotateProjects()` in `index.html`. Projects with `- pin: yes`
+  (thrive and diamond-pricing; never rotate these) always come first. All other projects share the remaining 4 of the 6
+  first-page spots, in `order` sequence; the window moves forward by 4 every Monday 00:00 UTC (week 0 = 2026-12-28), so
+  every student project reaches the first page in turn. New projects get the next `order` number and join automatically.
 - `content/news.md`: Industry News. Fields: link, source, date, category (prices | market | ai), takeaway.
 - `content/ai-resources.md`: AI Watch. Fields: link, type (Video | Article | Paper), source, date, comment.
   The owner also adds items through the GitHub issue form (`.github/ISSUE_TEMPLATE/ai-watch.yml`).

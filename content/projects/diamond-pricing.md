@@ -7,6 +7,7 @@ In "Student work", add "- size: wide" to show an image full width.
 - type: group
 - label: Student project
 - order: 2
+- pin: yes
 - layout: brief
 - year: 2024
 - badge: student

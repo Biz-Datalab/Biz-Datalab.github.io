@@ -317,6 +317,7 @@
    ],
    "type": "funded",
    "order": "1",
+   "pin": "yes",
    "year": "2026",
    "period": "2025–2026 · one year",
    "funder": "North Valley Thrive (THRIVE) Catalyst grant, Idea Stage · $43,815",
@@ -418,6 +419,7 @@
    "type": "group",
    "label": "Student project",
    "order": "2",
+   "pin": "yes",
    "layout": "brief",
    "year": "2024",
    "badge": "student",
@@ -644,109 +646,6 @@
    "order_num": 4.0
   },
   {
-   "slug": "49ers-fan-engagement",
-   "title": "49ers Fan Sentiment & Team Performance Signals",
-   "sections": {
-    "domain knowledge": {
-     "name": "Domain knowledge",
-     "items": [],
-     "subs": [
-      {
-       "title": "Real fans, real games",
-       "bullets": [],
-       "text": "The team surveyed 63 fans and matched their answers with weekly search interest and with team statistics for every game of the season, including yards, passing and rushing attempts, turnovers, points, and results."
-      }
-     ]
-    },
-    "research question": {
-     "name": "Research question",
-     "items": [
-      [
-       "Do fans' reported engagement and their online search behavior tell the same story? The team asked how team performance shapes fan engagement, whether survey answers line up with search activity, and which fan behaviors show up in search trends. Students also analyzed fans' own words: what the team should improve next season and which player stood out most."
-      ]
-     ],
-     "subs": []
-    },
-    "student work": {
-     "name": "Student work",
-     "items": [],
-     "subs": [
-      {
-       "title": "Two kinds of evidence",
-       "bullets": [],
-       "text": "Survey answers show what fans say; search trends show what fans do. Comparing the two let students test whether self-reported engagement matches real online behavior, using five statistical tests. Right: the game-by-game team data the students compiled for the season.",
-       "size": "side",
-       "images": [
-        "projects/49ers-fan-engagement/game-data.png"
-       ]
-      },
-      {
-       "title": "What fans want improved, and who stood out",
-       "bullets": [],
-       "text": "Left: asked what the 49ers should improve next season, fans most often named defense, offense, and keeping players healthy. Right: asked which player stood out, fans most often named Christian McCaffrey and Brock Purdy.",
-       "images": [
-        "projects/49ers-fan-engagement/cloud-improve.png",
-        "projects/49ers-fan-engagement/cloud-standout-player.png"
-       ],
-       "size": "wide"
-      },
-      {
-       "title": "Season satisfaction",
-       "bullets": [],
-       "text": "About 59% of respondents rated their satisfaction with the season 4 or 5 out of 5.",
-       "images": [
-        "projects/49ers-fan-engagement/season-satisfaction.png"
-       ]
-      },
-      {
-       "title": "A star-driven season",
-       "bullets": [],
-       "text": "About 90% of respondents rated Christian McCaffrey's impact on the team 4 or 5 out of 5.",
-       "images": [
-        "projects/49ers-fan-engagement/mccaffrey-impact.png"
-       ]
-      }
-     ],
-     "intro": "Selected results from the students' final report."
-    },
-    "acknowledgments": {
-     "name": "Acknowledgments",
-     "items": [
-      [
-       "We thank the 49ers fans who took the time to answer the survey."
-      ]
-     ],
-     "subs": []
-    },
-    "for instructors": {
-     "name": "For instructors",
-     "items": [
-      [
-       "This project can be adapted to other sports teams, brands, or any topic where a survey can be compared with public search data. Detailed assignment instructions are available on request, and you are welcome to contact me."
-      ]
-     ],
-     "subs": []
-    }
-   },
-   "section_order": [
-    "domain knowledge",
-    "research question",
-    "student work",
-    "acknowledgments",
-    "for instructors"
-   ],
-   "type": "group",
-   "label": "Student group project",
-   "badge": "student",
-   "order": "5",
-   "layout": "brief",
-   "year": "2026",
-   "image": "projects/49ers-fan-engagement/cloud-standout-player.png",
-   "students": "Luis Torres, Nick Gill, Giovanni Garcia, Sundeep Badwal, and Antonio Munoz",
-   "summary": "How closely does fan engagement follow what happens on the field? A student team studied San Francisco 49ers fans during the 2025–2026 NFL season, combining a survey of 63 fans with weekly Google search interest in California and game-by-game team data. Fans' reported satisfaction and their search activity moved in the same direction, and engagement rose and fell with the team's results, pointing to fan engagement that is largely performance-based and driven by star players. One team member received a mini internship opportunity with the San Francisco 49ers.",
-   "order_num": 5.0
-  },
-  {
    "slug": "stockton-manufacturing",
    "title": "Why Stockton Works for Manufacturing",
    "sections": {
@@ -842,12 +741,159 @@
    "type": "group",
    "label": "Student group project",
    "badge": "student",
-   "order": "6",
+   "order": "5",
    "layout": "brief",
    "year": "2026",
    "image": "projects/stockton-manufacturing/port-of-stockton-visit.jpg",
    "students": "Felipe Cosio, Gursehajpal Singh, Leonardo Magana, Eric Cardenas, and Fatima Naeem",
    "summary": "Could Stockton be the next home for solar lighting manufacturing? A student team used public labor, workforce, and freight data, visited the Port of Stockton, and checked their findings with industry experts. The answer was yes. Stockton combines a deep-water inland port with customs service and a Foreign Trade Zone, about 300 acres of port land ready for development, direct access to Interstate 5, Highway 99, and rail, a large available workforce, and labor and freight costs well below the Bay Area. The team concluded that the Port of Stockton is the strongest site for a new solar lighting plant.",
+   "order_num": 5.0
+  },
+  {
+   "slug": "databricks",
+   "title": "Exploring Databricks for AI-Assisted Business Research",
+   "sections": {
+    "domain knowledge": {
+     "name": "Domain knowledge",
+     "items": [],
+     "subs": [
+      {
+       "title": "What is Databricks?",
+       "bullets": [],
+       "text": "Databricks is a cloud analytics platform that brings data storage, SQL queries, notebooks, dashboards, and AI tools into one workspace. Its built-in assistant, Genie Code, can write and run code and build dashboards from a question typed in plain English.",
+       "link": "https://docs.databricks.com/aws/en/introduction/",
+       "linktext": "Read the Databricks overview ↗"
+      },
+      {
+       "title": "Data source: WRDS Compustat",
+       "bullets": [],
+       "text": "The team downloaded Compustat North America annual financial data from Wharton Research Data Services (WRDS): 4,412 company-year records for retail and restaurant companies, fiscal years 2010 to 2024, with sales, net income, assets, and liabilities. The file was loaded into Databricks unchanged, then filtered for each question, for example 59 restaurant records for FY2024."
+      },
+      {
+       "title": "Demonstration video",
+       "bullets": [],
+       "text": "A 12-minute screen recording by the team shows how to log in to Databricks and explore its key features: SQL queries, notebooks, dashboards, and the AI assistant.",
+       "link": "https://drive.google.com/file/d/1iXHwiAURP7OHe66T1dxrSsqMw5AXxdkv/view",
+       "linktext": "Watch the video ↗"
+      }
+     ]
+    },
+    "research question": {
+     "name": "Research question",
+     "items": [
+      [
+       "How well can AI turn financial data into reliable business insights? The team tested Databricks on three business tasks: reviewing restaurant balance sheets, benchmarking big-box retail competitors, and asking whether COVID-19 caused a temporary shock or a lasting shift in retail sales. For each task they judged the usefulness of the output, recalculated the numbers independently, and recorded where human judgment was still needed."
+      ]
+     ],
+     "subs": []
+    },
+    "student work": {
+     "name": "Student work",
+     "items": [],
+     "subs": [
+      {
+       "title": "Inspecting the raw data",
+       "bullets": [],
+       "text": "Before asking the AI anything, the team checked the WRDS file in the SQL editor: 4,412 rows, no missing assets, 15 missing liabilities, and no duplicate company-years.",
+       "size": "wide",
+       "images": [
+        "projects/databricks/sql-data-checks.png"
+       ]
+      },
+      {
+       "title": "From raw data to analysis-ready tables",
+       "bullets": [],
+       "text": "Following the layered structure Databricks recommends, the team kept the raw file, built a restaurant-only table, and added a final table with readable column names and financial ratios. Clear column names help the AI assistant choose the right calculations.",
+       "size": "side",
+       "images": [
+        "projects/databricks/catalog-tables.png"
+       ]
+      },
+      {
+       "title": "Which restaurants need a closer look?",
+       "bullets": [],
+       "text": "Left: FY2024 liabilities-to-assets ratios for 59 restaurant companies; 16 report liabilities above assets. Right: the ten largest increases from FY2019 to FY2024, led by Red Robin (+42 percentage points). These ratios flag companies for further review; they do not predict bankruptcy.",
+       "images": [
+        "projects/databricks/leverage-fy2024.png",
+        "projects/databricks/leverage-increases.png"
+       ],
+       "size": "wide"
+      },
+      {
+       "title": "Independent check: a hidden filter",
+       "bullets": [],
+       "text": "The team recalculated the AI's numbers in Python. The math matched, but in this query the AI had added filters on its own that dropped 41 company-years with missing cost data. That turned a flat industry gross margin (31.9% in 2010, 32.0% in 2024) into an apparent upward trend.",
+       "size": "side",
+       "images": [
+        "projects/databricks/hidden-filter-sql.png"
+       ]
+      },
+      {
+       "title": "Correct numbers, explanations to check",
+       "bullets": [],
+       "text": "Across all three tasks, every recalculated value matched, yet each task needed a person to correct the AI's written explanation.",
+       "size": "wide",
+       "images": [
+        "projects/databricks/reliability-table.png"
+       ]
+      },
+      {
+       "title": "COVID-19: shock or lasting shift?",
+       "bullets": [],
+       "text": "An AI-built dashboard compares actual sector sales (blue) with a trend fitted to 2014–2019 (orange). Online sales were still about 23% above trend in 2024, while family clothing stores returned to trend by 2021.",
+       "size": "wide",
+       "images": [
+        "projects/databricks/covid-dashboard.png"
+       ]
+      }
+     ],
+     "intro": "Selected visuals from the team's final presentation, captured in their Databricks workspace."
+    },
+    "key takeaways": {
+     "name": "Key takeaways",
+     "items": [
+      [
+       "Speed: from one plain-English question, Databricks produced multi-step SQL, results, and charts in minutes, all in one workspace, and every calculation the team checked was correct."
+      ],
+      [
+       "Judgment: correct numbers did not guarantee a correct story. In one summary the AI wrote that Fat Brands was already above 100% in 2019, while its own table showed 93.5%. Hidden filters, a sector total driven mostly by one company, and companies leaving the sample also changed what the results seemed to say."
+      ],
+      [
+       "Advice for new users: start with a small, familiar dataset, read the generated SQL before the explanation, check which companies are counted in each total, and approve the AI's actions by hand."
+      ],
+      [
+       "Conclusion: AI sped up the team's analysis, but human review remained essential to reliable insights."
+      ]
+     ],
+     "subs": []
+    },
+    "for instructors": {
+     "name": "For instructors",
+     "items": [
+      [
+       "This project can be adapted to other datasets, industries, or AI-assisted analytics platforms. Detailed assignment instructions are available on request, and you are welcome to contact me."
+      ]
+     ],
+     "subs": []
+    }
+   },
+   "section_order": [
+    "domain knowledge",
+    "research question",
+    "student work",
+    "key takeaways",
+    "for instructors"
+   ],
+   "type": "group",
+   "label": "Student group project",
+   "badge": "student",
+   "order": "6",
+   "layout": "brief",
+   "year": "2026",
+   "image": "projects/databricks/covid-dashboard.png",
+   "students": "Luca Baltzer, Xavier Ward, and Cole Williams",
+   "footnote": "If you are interested in viewing the full PowerPoint presentation, please contact me.",
+   "summary": "Can business researchers trust a financial analysis produced with the help of AI? A graduate student team explored Databricks, a cloud platform for data and AI, using WRDS Compustat financial data on restaurant and retail companies. They loaded and cleaned the data, wrote SQL, built notebooks and dashboards, and asked the platform's AI assistant business questions in plain English, then checked its work on their own. Every calculation they checked was correct, but each analysis needed a person to correct the AI's written explanation: a practical lesson in how to use AI tools well.",
    "order_num": 6.0
   },
   {
@@ -1048,31 +1094,17 @@
    "order_num": 8.0
   },
   {
-   "slug": "databricks",
-   "title": "Exploring Databricks for AI-Assisted Business Research",
+   "slug": "49ers-fan-engagement",
+   "title": "49ers Fan Sentiment & Team Performance Signals",
    "sections": {
     "domain knowledge": {
      "name": "Domain knowledge",
      "items": [],
      "subs": [
       {
-       "title": "What is Databricks?",
+       "title": "Real fans, real games",
        "bullets": [],
-       "text": "Databricks is a cloud analytics platform that brings data storage, SQL queries, notebooks, dashboards, and AI tools into one workspace. Its built-in assistant, Genie Code, can write and run code and build dashboards from a question typed in plain English.",
-       "link": "https://docs.databricks.com/aws/en/introduction/",
-       "linktext": "Read the Databricks overview ↗"
-      },
-      {
-       "title": "Data source: WRDS Compustat",
-       "bullets": [],
-       "text": "The team downloaded Compustat North America annual financial data from Wharton Research Data Services (WRDS): 4,412 company-year records for retail and restaurant companies, fiscal years 2010 to 2024, with sales, net income, assets, and liabilities. The file was loaded into Databricks unchanged, then filtered for each question, for example 59 restaurant records for FY2024."
-      },
-      {
-       "title": "Demonstration video",
-       "bullets": [],
-       "text": "A 12-minute screen recording by the team shows how to log in to Databricks and explore its key features: SQL queries, notebooks, dashboards, and the AI assistant.",
-       "link": "https://drive.google.com/file/d/1iXHwiAURP7OHe66T1dxrSsqMw5AXxdkv/view",
-       "linktext": "Watch the video ↗"
+       "text": "The team surveyed 63 fans and matched their answers with weekly search interest and with team statistics for every game of the season, including yards, passing and rushing attempts, turnovers, points, and results."
       }
      ]
     },
@@ -1080,7 +1112,7 @@
      "name": "Research question",
      "items": [
       [
-       "How well can AI turn financial data into reliable business insights? The team tested Databricks on three business tasks: reviewing restaurant balance sheets, benchmarking big-box retail competitors, and asking whether COVID-19 caused a temporary shock or a lasting shift in retail sales. For each task they judged the usefulness of the output, recalculated the numbers independently, and recorded where human judgment was still needed."
+       "Do fans' reported engagement and their online search behavior tell the same story? The team asked how team performance shapes fan engagement, whether survey answers line up with search activity, and which fan behaviors show up in search trends. Students also analyzed fans' own words: what the team should improve next season and which player stood out most."
       ]
      ],
      "subs": []
@@ -1090,77 +1122,48 @@
      "items": [],
      "subs": [
       {
-       "title": "Inspecting the raw data",
+       "title": "Two kinds of evidence",
        "bullets": [],
-       "text": "Before asking the AI anything, the team checked the WRDS file in the SQL editor: 4,412 rows, no missing assets, 15 missing liabilities, and no duplicate company-years.",
-       "size": "wide",
-       "images": [
-        "projects/databricks/sql-data-checks.png"
-       ]
-      },
-      {
-       "title": "From raw data to analysis-ready tables",
-       "bullets": [],
-       "text": "Following the layered structure Databricks recommends, the team kept the raw file, built a restaurant-only table, and added a final table with readable column names and financial ratios. Clear column names help the AI assistant choose the right calculations.",
+       "text": "Survey answers show what fans say; search trends show what fans do. Comparing the two let students test whether self-reported engagement matches real online behavior, using five statistical tests. Right: the game-by-game team data the students compiled for the season.",
        "size": "side",
        "images": [
-        "projects/databricks/catalog-tables.png"
+        "projects/49ers-fan-engagement/game-data.png"
        ]
       },
       {
-       "title": "Which restaurants need a closer look?",
+       "title": "What fans want improved, and who stood out",
        "bullets": [],
-       "text": "Left: FY2024 liabilities-to-assets ratios for 59 restaurant companies; 16 report liabilities above assets. Right: the ten largest increases from FY2019 to FY2024, led by Red Robin (+42 percentage points). These ratios flag companies for further review; they do not predict bankruptcy.",
+       "text": "Left: asked what the 49ers should improve next season, fans most often named defense, offense, and keeping players healthy. Right: asked which player stood out, fans most often named Christian McCaffrey and Brock Purdy.",
        "images": [
-        "projects/databricks/leverage-fy2024.png",
-        "projects/databricks/leverage-increases.png"
+        "projects/49ers-fan-engagement/cloud-improve.png",
+        "projects/49ers-fan-engagement/cloud-standout-player.png"
        ],
        "size": "wide"
       },
       {
-       "title": "Independent check: a hidden filter",
+       "title": "Season satisfaction",
        "bullets": [],
-       "text": "The team recalculated the AI's numbers in Python. The math matched, but in this query the AI had added filters on its own that dropped 41 company-years with missing cost data. That turned a flat industry gross margin (31.9% in 2010, 32.0% in 2024) into an apparent upward trend.",
-       "size": "side",
+       "text": "About 59% of respondents rated their satisfaction with the season 4 or 5 out of 5.",
        "images": [
-        "projects/databricks/hidden-filter-sql.png"
+        "projects/49ers-fan-engagement/season-satisfaction.png"
        ]
       },
       {
-       "title": "Correct numbers, explanations to check",
+       "title": "A star-driven season",
        "bullets": [],
-       "text": "Across all three tasks, every recalculated value matched, yet each task needed a person to correct the AI's written explanation.",
-       "size": "wide",
+       "text": "About 90% of respondents rated Christian McCaffrey's impact on the team 4 or 5 out of 5.",
        "images": [
-        "projects/databricks/reliability-table.png"
-       ]
-      },
-      {
-       "title": "COVID-19: shock or lasting shift?",
-       "bullets": [],
-       "text": "An AI-built dashboard compares actual sector sales (blue) with a trend fitted to 2014–2019 (orange). Online sales were still about 23% above trend in 2024, while family clothing stores returned to trend by 2021.",
-       "size": "wide",
-       "images": [
-        "projects/databricks/covid-dashboard.png"
+        "projects/49ers-fan-engagement/mccaffrey-impact.png"
        ]
       }
      ],
-     "intro": "Selected visuals from the team's final presentation, captured in their Databricks workspace."
+     "intro": "Selected results from the students' final report."
     },
-    "key takeaways": {
-     "name": "Key takeaways",
+    "acknowledgments": {
+     "name": "Acknowledgments",
      "items": [
       [
-       "Speed: from one plain-English question, Databricks produced multi-step SQL, results, and charts in minutes, all in one workspace, and every calculation the team checked was correct."
-      ],
-      [
-       "Judgment: correct numbers did not guarantee a correct story. In one summary the AI wrote that Fat Brands was already above 100% in 2019, while its own table showed 93.5%. Hidden filters, a sector total driven mostly by one company, and companies leaving the sample also changed what the results seemed to say."
-      ],
-      [
-       "Advice for new users: start with a small, familiar dataset, read the generated SQL before the explanation, check which companies are counted in each total, and approve the AI's actions by hand."
-      ],
-      [
-       "Conclusion: AI sped up the team's analysis, but human review remained essential to reliable insights."
+       "We thank the 49ers fans who took the time to answer the survey."
       ]
      ],
      "subs": []
@@ -1169,7 +1172,7 @@
      "name": "For instructors",
      "items": [
       [
-       "This project can be adapted to other datasets, industries, or AI-assisted analytics platforms. Detailed assignment instructions are available on request, and you are welcome to contact me."
+       "This project can be adapted to other sports teams, brands, or any topic where a survey can be compared with public search data. Detailed assignment instructions are available on request, and you are welcome to contact me."
       ]
      ],
      "subs": []
@@ -1179,7 +1182,7 @@
     "domain knowledge",
     "research question",
     "student work",
-    "key takeaways",
+    "acknowledgments",
     "for instructors"
    ],
    "type": "group",
@@ -1188,10 +1191,9 @@
    "order": "9",
    "layout": "brief",
    "year": "2026",
-   "image": "projects/databricks/covid-dashboard.png",
-   "students": "Luca Baltzer, Xavier Ward, and Cole Williams",
-   "footnote": "If you are interested in viewing the full PowerPoint presentation, please contact me.",
-   "summary": "Can business researchers trust a financial analysis produced with the help of AI? A graduate student team explored Databricks, a cloud platform for data and AI, using WRDS Compustat financial data on restaurant and retail companies. They loaded and cleaned the data, wrote SQL, built notebooks and dashboards, and asked the platform's AI assistant business questions in plain English, then checked its work on their own. Every calculation they checked was correct, but each analysis needed a person to correct the AI's written explanation: a practical lesson in how to use AI tools well.",
+   "image": "projects/49ers-fan-engagement/cloud-standout-player.png",
+   "students": "Luis Torres, Nick Gill, Giovanni Garcia, Sundeep Badwal, and Antonio Munoz",
+   "summary": "How closely does fan engagement follow what happens on the field? A student team studied San Francisco 49ers fans during the 2025–2026 NFL season, combining a survey of 63 fans with weekly Google search interest in California and game-by-game team data. Fans' reported satisfaction and their search activity moved in the same direction, and engagement rose and fell with the team's results, pointing to fan engagement that is largely performance-based and driven by star players. One team member received a mini internship opportunity with the San Francisco 49ers.",
    "order_num": 9.0
   }
  ],
