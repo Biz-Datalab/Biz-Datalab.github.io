@@ -12,6 +12,12 @@ The newest date shows first on the site. Type is Video, Article, or Paper. Only 
 - date: 2026-11-01
 -->
 
+## What is recursive self-improvement?
+- link: https://hsph.harvard.edu/advanced-learning-academy/news/recursive-self-improvement/
+- type: Article
+- source: Harvard T.H. Chan School of Public Health
+- date: 2026-11-10
+
 ## Independent Assessment of Anthropic’s Agent Control and Monitoring Systems
 - link: https://metr.org/blog/2026-12-22-anthropic-control-assessment/
 - type: Article
