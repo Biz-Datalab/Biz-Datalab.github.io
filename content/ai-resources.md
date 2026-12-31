@@ -12,6 +12,12 @@ The newest date shows first on the site. Type is Video, Article, or Paper. Only 
 - date: 2026-11-01
 -->
 
+## Independent Assessment of Anthropic’s Agent Control and Monitoring Systems
+- link: https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+- type: Article
+- source: METR
+- date: 2026-12-22
+
 ## More Students Use AI for Homework, and More Believe It Harms Critical Thinking: Selected Findings from the American Youth Panel
 - link: https://www.rand.org/pubs/research_reports/RRA4742-1.html
 - type: Article
